@@ -11,3 +11,5 @@
 - **Finding:** Sandwiches had the most total leftovers (48 items) and the highest waste rates (40% on Monday, 56% on Friday). Friday also had far more waste than Monday, with 128 leftover items compared with 42, even though the same number of items (380) was prepared on both days.
 - **Limits:** The limits in this data is that it only includes two days, which is a few to see a pattern for this data. Including all school days would be good for this.
 - **AI use:** Claude, mostly for helping to construct better grammar for the answers.
+- **Commit List**<img width="1086" height="432" alt="image" src="https://github.com/user-attachments/assets/541bab04-9d7b-47f2-a125-94134fe1d8b1" />
+
