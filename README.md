@@ -12,4 +12,7 @@
 - **Limits:** The limits in this data is that it only includes two days, which is a few to see a pattern for this data. Including all school days would be good for this.
 - **AI use:** Claude, mostly for helping to construct better grammar for the answers.
 - **Commit List**<img width="1086" height="432" alt="image" src="https://github.com/user-attachments/assets/541bab04-9d7b-47f2-a125-94134fe1d8b1" />
+## Lab 3: Python Data Drills
+- Notebook: Lab3_Ardiente.ipynb
+- I practiced debugging and writing Python programs that perform basic data computations.
 
